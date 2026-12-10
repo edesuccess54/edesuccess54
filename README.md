@@ -41,28 +41,6 @@ Welcome to my GitHub profile! I'm a passionate and experienced **Frontend Develo
 - ✅ Work in agile teams, review PRs, and follow modern **Git workflows**.
 - ✅ Write reusable, modular components with **TypeScript** and **React best practices**.
 
----
-
-## 📂 Featured Projects
-
-> 📌 _Pinned repositories will show up here when added to your GitHub profile_
-
-Here are a few selected projects that demonstrate my skills:
-
-### 🏬 **Ecommerce Platform**
-- Built with: `Next.js`, `Tailwind CSS`, `Redux Toolkit`, `Framer Motion`
-- Features: Authentication, product filtering, dynamic routing, Stripe integration
-- [🔗 View Repository](#)
-
----
-
-### 🗂 **Project Management Dashboard**
-- Built with: `React`, `TypeScript`, `TanStack Query`, `Framer Motion`
-- Features: Drag and drop, real-time updates, animations, RESTful API integration
-- [🔗 View Repository](#)
-
-<!--
----
 
 ## 📈 GitHub Stats
 
@@ -72,17 +50,12 @@ Here are a few selected projects that demonstrate my skills:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edesuccess54&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
----
--->
 
 ## 📫 Let's Connect
 
 I'm always open to collaborating on interesting projects or freelance opportunities. Feel free to reach out!
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/edesuccess/)
-- 🐦 [Twitter]()
-- 📧 Email: edesuccess54@gmail.com
-
 ---
 
 ## 💬 Fun Fact
