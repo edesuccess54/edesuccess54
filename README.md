@@ -40,16 +40,7 @@ Welcome to my GitHub profile! I'm a passionate and experienced **Frontend Develo
 - ✅ Create sleek transitions and animations using **Framer Motion**.
 - ✅ Work in agile teams, review PRs, and follow modern **Git workflows**.
 - ✅ Write reusable, modular components with **TypeScript** and **React best practices**.
-
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=edesuccess54&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=edesuccess54&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
+  
 
 ## 📫 Let's Connect
 
